@@ -2,6 +2,8 @@ Every StrongLoop module will have a README.md.
 
 For modules that are intended to be used "standalone", the README should provide information on how to use the module.  If the module is normally not used by itself, but rather as part of a larger set of modules, then it should link to other documentation that describes how it is used.
 
+Normally, the README should not be more than a few screens long.  If you need to provide additional information, create a `docs` directory containing additional markdown files with further details.
+
 The purpose of the README is:
 
 - Explain the purpose of the module and how to use it (but see above).
