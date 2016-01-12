@@ -23,7 +23,7 @@ The README should have the following sections:
  - Focus should be on using the module on its own, independently of other modules.  StrongLoop documentation will describe how to use it with other modules (as part of the larger framework). 
  - Start with a very simple example in the README, then link to further examples in the `/examples` directory, if provided.  
  - Briefly explain the most common use cases.
-- **Related resources**: Link to other docs, relevant blog posts, other relevant modules.
+- **Related resources** (optional): Link to other docs, relevant blog posts, other relevant modules.
 - **Contributions** - Information relevant to contributors, including any specific steps needed to setup the development and test environment.  Link to a common document such as https://github.com/strongloop/loopback/blob/master/CONTRIBUTING.md.  Suggested blurb: 
 
 > IBM/StrongLoop is an active supporter of open source and welcomes contributions to our projects as well as those of the Node.js community in general. For more information on how to contribute please refer to the [Contribution Guide](https://github.com/strongloop/loopback/blob/master/CONTRIBUTING.md).
