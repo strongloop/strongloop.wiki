@@ -1,0 +1,29 @@
+Every StrongLoop module will have a README.md.  Note that for modules published to npm, the README also appears in the npmjs.com pacakge page.
+
+The purpose of the README is:
+
+- Enable developers to use the module on its own, outside the context of the LoopBack (or other) framework. StrongLoop documentation will describe how to use it context of other SL modules.
+- Give a "good impression" of IBM/StrongLoop software, dev practices, etc.
+- Landing page to direct people to docs and other SL info resources.
+- Promote SEO and other mind-share.  
+- Encourage community OS contributions and participation
+
+The README should have the following sections:
+
+- **Summary**: A one-sentence description of what the module does.  This should be the same as the npmjs.org blurb (which comes from the description property of package.json).  Since npm doesn't handle markdown for the blurb, avoid using markdown in the summary sentence.
+- **Overview**: A paragraph with more high-level information on what the module does, what problems it solves, why one would use it and how, etc.  For larger modules, this would include a bullet-list of features.  
+- Installation:  Typically this is just
+      `npm install module-name`
+    But include any other steps or requirements.  
+- Basic use:  
+ - Focus should be on using the module on its own, independently of other modules.  StrongLoop documentation will describe how to use it with other modules (as part of the larger framework). 
+ - Start with a very simple example in the README, then link to further examples in the /examples directory.  See Examples below.
+ - Briefly explain the most common use cases.
+ - Related resources: Link to the StrongLoop docs (Confluence and API docs, if applicable), relevant blog posts, other relevant modules.
+- Contributor's Guide - information relevant to contributors, including any specific steps needed to setup the development and test environment.
+- How to contribute: Link to a common document such as https://github.com/strongloop/loopback/blob/master/CONTRIBUTING.md.  Suggested blurb:
+> IBM/StrongLoop is an active supporter of open source and welcomes contributions to our projects as well as those of the Node.js community in general. For more information on how to contribute please refer to the [Contribution Guide](https://github.com/strongloop/loopback/blob/master/CONTRIBUTING.md).
+
+- Tests: What tests are included; how to run them. The convention for running tests is npm test.  All our projects should follow this convention.
+- Contributors: Names of module "owners" (SL lead developers) and other developers who have contributed.
+- License - Link to the license, with a short description of what it is (i.e. "MIT License", "StrongLoop License", "Dual License", etc.)
