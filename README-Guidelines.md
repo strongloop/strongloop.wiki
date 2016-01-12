@@ -1,10 +1,12 @@
-Every StrongLoop module will have a README.md.  Note that for modules published to npm, the README also appears in the npmjs.com pacakge page.
+Every StrongLoop module will have a README.md.  
+
+For modules that are intended to be used "standalone", the README should provide information on how to use the module.  If the module is normally not used by itself, but rather as part of a larger set of modules, then it should link to other documentation that describes how it is used.
 
 The purpose of the README is:
 
-- Enable developers to use the module on its own, outside the context of the LoopBack (or other) framework. StrongLoop documentation will describe how to use it context of other SL modules.
+- Explain the purpose of the module and how to use it (but see above).
 - Give a "good impression" of IBM/StrongLoop software, dev practices, etc.
-- Landing page to direct people to docs and other SL info resources.
+- Landing page to direct people to docs and other information resources.  Note that for modules published to npm, the README also appears in the npmjs.com package page.
 - Promote SEO and other mind-share.  
 - Encourage community OS contributions and participation
 
