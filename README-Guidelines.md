@@ -21,7 +21,7 @@ The README should have the following sections:
     But include any other steps or requirements.  
 - **Basic use**:  
  - Focus should be on using the module on its own, independently of other modules.  StrongLoop documentation will describe how to use it with other modules (as part of the larger framework). 
- - Start with a very simple example in the README, then link to further examples in the /examples directory.  See Examples below.
+ - Start with a very simple example in the README, then link to further examples in the `/examples` directory, if provided.  
  - Briefly explain the most common use cases.
 - **Related resources**: Link to other docs, relevant blog posts, other relevant modules.
 - **Contributions** - Information relevant to contributors, including any specific steps needed to setup the development and test environment.  Link to a common document such as https://github.com/strongloop/loopback/blob/master/CONTRIBUTING.md.  Suggested blurb: 
