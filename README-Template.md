@@ -22,7 +22,7 @@ Other installagion info, if necessary.
 
 Basic use info. Focus on using the module on its own, independently of other modules.  StrongLoop documentation will describe how to use it with other modules.  Start with a very simple example in the README, then link to further examples in the `/examples` directory, if provided. 
 
-## Resources
+## Resources (Optional)
 
 Links to other docs, relevant blog posts, other relevant modules.
 
