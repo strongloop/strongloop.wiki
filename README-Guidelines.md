@@ -28,6 +28,6 @@ The README should have the following sections:
 
 > IBM/StrongLoop is an active supporter of open source and welcomes contributions to our projects as well as those of the Node.js community in general. For more information on how to contribute please refer to the [Contribution Guide](https://github.com/strongloop/loopback/blob/master/CONTRIBUTING.md).
 
-- **Tests**: What tests are included; how to run them. The convention for running tests is npm test.  All our projects should follow this convention.
+- **Tests**: What tests are included; how to run them. The convention for running tests is `npm test`.  All our projects should follow this convention.
 - **Contributors**: Names of module "owners" (SL lead developers) and other developers who have contributed.
-- License - Link to the license, with a short description of what it is (i.e. "MIT License", "StrongLoop License", "Dual License", etc.)
+- **License** - Link to the license, with a short description of what it is (i.e. "MIT License", "StrongLoop License", "Dual License", etc.)
