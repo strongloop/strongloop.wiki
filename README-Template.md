@@ -21,7 +21,7 @@ One-paragraph with more high-level information on what the module does, what pro
 npm install <repo-name>
 ```
 
-Other installagion info, if necessary.
+Other installation info, if necessary.
 
 ## Use
 
