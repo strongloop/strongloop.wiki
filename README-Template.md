@@ -1,4 +1,4 @@
-> NOTE: This is a template for a basic README file.
+> NOTE: This is a template for a basic README file.  To use it, 
 
 # Name of repository
 
