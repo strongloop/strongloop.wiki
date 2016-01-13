@@ -1,4 +1,9 @@
-> NOTE: This is a template for a basic README file.  To use it, 
+
+> This is a template for a basic README file.  To use it:
+
+> 1. Click **Edit** at above right.
+1. Copy the contents of the file (please don't modify this file).
+1. Paste into your repo README, and replace the text with your text.
 
 # Name of repository
 
